@@ -49,17 +49,6 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity-alias>
-        <activity-alias
-            android:name=".SymbolTechnik"
-            android:targetActivity=".MainActivity"
-            android:icon="@mipmap/ic_launcher_technik"
-            android:enabled="false"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
-        </activity-alias>
         <!-- /rosenweg-gruppenfarbe -->
         <!-- Ruecksprung der Anmeldung (ch.rosenweg4303.waschkueche:/anmeldung) bringt
              rosenweg_basis mit (RuecksprungActivity, Schema = applicationId). -->
