@@ -310,6 +310,11 @@ void main() {
   test('Kennung, Ordner und Logo passen zusammen', () {
     expect(appAngaben.kennung, 'ch.rosenweg4303.waschkueche');
     expect(appAngaben.gruppe, RosenwegGruppe.bewohner);
+    // Technik hat keine Zusatzfunktion (waschAdmin ist rein rechtebasiert): nur rot/blau
+    expect(appAngaben.farbGruppen, {RosenwegGruppe.verwaltung});
+    expect(gruppeAusRechten(appAngaben, Rechte.ausAuthMe({'groups': ['technik']})), RosenwegGruppe.verwaltung);
+    expect(gruppeAusRechten(appAngaben, Rechte.ausAuthMe({'groups': ['r9-bewohner']})), RosenwegGruppe.bewohner);
+    expect(gruppeAusRechten(appAngaben, Rechte.ausAuthMe({'groups': ['r9-bewohner'], 'permissions': {'waschküche-admin': 'write'}})), RosenwegGruppe.verwaltung);
     expect(File('assets/logo/${appAngaben.ordner}-512.png').existsSync(), isTrue);
     expect(File('assets/logo/${appAngaben.ordner}-klein.png').existsSync(), isTrue);
   });

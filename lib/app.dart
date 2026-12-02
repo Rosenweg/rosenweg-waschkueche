@@ -18,7 +18,7 @@ const appAngaben = RosenwegApp(
   // neue-app.sh setzt sie aus werkzeug/logo/flutter-apps.txt
   gruppe: RosenwegGruppe.bewohner,
   // Farbe nach freigeschalteter Funktion (rosenweg-basis docs/gruppenfarbe.md): Verwalten ab Seitenrecht waschküche-admin (Verwaltung); Technik/Praesident alles
-  farbGruppen: {RosenwegGruppe.verwaltung, RosenwegGruppe.technik},
+  farbGruppen: {RosenwegGruppe.verwaltung},
   farbRechte: {'waschküche-admin'},
 );
 
