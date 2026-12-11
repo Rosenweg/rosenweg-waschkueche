@@ -22,11 +22,21 @@ Future<void> erinnerungsAbfrage(HintergrundKontext k) async {
 /// (Anmeldeschirm mit Karte, QR, Konto; an Stationen still per Kerberos;
 /// auf geteilten Telefonen ueber Rosenweg Geraet) und der Updater
 /// (aus auf Rosenweg-Stationen, Android, iOS). Erst danach kommt [Haupt].
+///
+/// push: Meldungen ueber FCM, sonst eigene Verbindung (rosenweg_basis
+/// docs/push.md). Jede Meldung stoesst die Abfrage sofort an (Erinnerungen neu
+/// planen, z. B. wenn die Verwaltung eine Reservation aendert); bei offener App
+/// laden Belegung und eigene Reservationen neu ([neueDaten]).
+///
+/// vorfuehrung: im Play-Build „Vorführung ansehen“ mit der Attrappe (erfundene
+/// Reservationen, kein Server, keine Erinnerungen). RW_ATTRAPPE=1 startet
+/// gleich die Vorfuehrung.
 void main() {
-  if (!attrappe) HintergrundAbfrage.anmelden(appAngaben, hintergrund);
+  if (!rosenwegAttrappeSchalter) HintergrundAbfrage.anmelden(appAngaben, hintergrund);
   rosenwegStarten(
     appAngaben,
     (sitzung) => Haupt(sitzung: sitzung),
-    sitzung: attrappe ? RosenwegSitzung(appAngaben, transport: Attrappe()) : null,
+    push: RosenwegPush(beiNachricht: (_) => neueDaten.value++),
+    vorfuehrung: RosenwegVorfuehrung(transport: Attrappe.new, text: 'Beispiel-Belegung mit erfundenen Reservationen'),
   );
 }

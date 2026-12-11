@@ -24,6 +24,9 @@ const verwaltenRecht = 'waschküche-admin';
 ///  * Verwalten (nur mit „waschküche-admin“ lesen; Technik/Praesident
 ///    immer): Uebersicht, Raeume, Nutzungen, Abrechnung, Preis
 ///
+/// Push (FCM, sonst eigene Verbindung): jede Meldung plant die Erinnerungen
+/// im Hintergrund neu, bei offener App laedt sie neu ([neueDaten]).
+///
 /// Erinnerung ohne Push: beim Oeffnen und bei jeder Rueckkehr in die App
 /// fragt sie die eigenen Termine ab, jede Minute rechnet sie den Hinweis
 /// oben neu, kurz vor Beginn kommt eine Meldung (solange die App offen ist).
@@ -43,7 +46,8 @@ class _HauptState extends State<Haupt> {
     WaschApi(widget.sitzung.api),
     jetzt: widget.jetzt,
     // geteilte Telefone: die Person wechselt – keine Erinnerung fuer die vorige
-    erinnerungen: !widget.sitzung.geteiltesTelefon && !attrappe,
+    // Vorfuehrung: keine Erinnerungen im System (erfundene Reservationen)
+    erinnerungen: !widget.sitzung.geteiltesTelefon && !vorfuehrungLaeuft,
   );
   StreamSubscription<String>? _angetippt;
   String _geplant = '';
@@ -52,9 +56,21 @@ class _HauptState extends State<Haupt> {
   int _minuten = 0;
   final _gemeldet = <int>{};
 
+  void Function()? _abmeldenAbmelden;
+
   @override
   void initState() {
     super.initState();
+    // Abmelden (Konto-Menue oder Einstellungen): aufraeumen wie bisher im eigenen Menue
+    // (nicht in der Vorfuehrung: die echten Erinnerungen und die Anmeldung beim System bleiben)
+    if (!vorfuehrungLaeuft) {
+      _abmeldenAbmelden = widget.sitzung.vorAbmelden(() async {
+        await erinnerungenEntfernen(await AppSpeicher.app('hintergrund'));
+        await HintergrundAbfrage.abmelden(widget.sitzung.app);
+      });
+    }
+    // Meldung (Push) bei offener App: neu laden
+    neueDaten.addListener(_neueDaten);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       widget.sitzung.rechte.laden().ignore();
       _stand.laden();
@@ -76,8 +92,14 @@ class _HauptState extends State<Haupt> {
     _leben = AppLifecycleListener(onResume: _stand.meineLaden);
   }
 
+  void _neueDaten() {
+    if (mounted && !vorfuehrungLaeuft) _stand.laden();
+  }
+
   @override
   void dispose() {
+    neueDaten.removeListener(_neueDaten);
+    _abmeldenAbmelden?.call();
     _uhr?.cancel();
     _leben?.dispose();
     _stand.removeListener(_meldenWennBald);
@@ -131,7 +153,7 @@ class _HauptState extends State<Haupt> {
           ),
           // das Raster braucht die Breite (sieben Tage)
           maxBreite: 1100,
-          aktionen: [_Menue(sitzung: s)],
+          sitzung: s,
           ziele: [
             GeruestZiel(
               titel: 'Belegung',
@@ -162,38 +184,6 @@ class _HauptState extends State<Haupt> {
       },
     );
   }
-}
-
-/// Menue oben rechts: Anmeldung (echter Stand), Ueber, Abmelden (nicht auf
-/// geteilten Telefonen – dort meldet Rosenweg Geraet ab).
-class _Menue extends StatelessWidget {
-  const _Menue({required this.sitzung});
-  final RosenwegSitzung sitzung;
-
-  @override
-  Widget build(BuildContext context) => PopupMenuButton<String>(
-        tooltip: 'Mehr',
-        onSelected: (w) async {
-          switch (w) {
-            case 'anmeldung':
-              await zeigeAnmeldung(context, sitzung);
-            case 'ueber':
-              await zeigeUeber(context, sitzung.app);
-            case 'abmelden':
-              if (await frage(context, 'Abmelden?', 'Danach musst du dich neu anmelden.', ja: 'Abmelden')) {
-                // keine Erinnerungen und keine Abfrage mehr fuer diese Person
-                await erinnerungenEntfernen(await AppSpeicher.app('hintergrund'));
-                await HintergrundAbfrage.abmelden(sitzung.app);
-                await sitzung.abmelden();
-              }
-          }
-        },
-        itemBuilder: (_) => [
-          PopupMenuItem(value: 'anmeldung', child: Text('Anmeldung: ${sitzung.name ?? 'angemeldet'}')),
-          PopupMenuItem(value: 'ueber', child: Text('Über ${sitzung.app.name}')),
-          if (!sitzung.geteiltesTelefon) const PopupMenuItem(value: 'abmelden', child: Text('Abmelden')),
-        ],
-      );
 }
 
 /// Hinweis oben: laufender oder naechster eigener Termin (bis 36 Stunden).

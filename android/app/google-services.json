@@ -1,0 +1,447 @@
+{
+  "project_info": {
+    "project_number": "1018125229141",
+    "project_id": "rosenweg-4303",
+    "storage_bucket": "rosenweg-4303.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:f944dd5184c12184f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.clock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:ba9bc4ad22e3903af7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.clock.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:3009b243492392e8f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.energie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:fa4407096d3a7597f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.internet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:1c7109bfe44568fef7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.mailfreigabe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:08cc92cc407f8f76f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.meintelefon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:649f5ae0357ceca5f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.messages"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:20080e4765569894f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:19fc344e5d6c9e2af7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.personen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:d832bd5422e43c13f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.profil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:05081f211a2857aff7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.projekte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:b6ee817afd719ac4f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.reparatur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:402fedfb36e3f95cf7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.salz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:8a8c8f4eb6b398eff7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.sicherungen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:d7e8aea31f896db9f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.stweg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:d39d5f62170459def7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.termine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:7f4cb2f4366f4474f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.tv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:bf02b127752d5bb8f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.unterlagen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:8caeb1c6126b6d1ef7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.vollmachten"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:970cf98f9737ffc2f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.waschkueche"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:3920d2119da385d2f7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.wetter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:1b4bbc7fc069519ff7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.zev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018125229141:android:57df0baa6b4bc8def7c8dc",
+        "android_client_info": {
+          "package_name": "ch.rosenweg4303.zutritt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKkYIMBRpiKP61nyDQs9iqGxXG9F7F_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

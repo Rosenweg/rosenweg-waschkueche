@@ -2,6 +2,15 @@ plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
+    // geladen, angewendet unten nur mit google-services.json
+    id("com.google.gms.google-services") apply false
+}
+
+// FCM (Firebase-Projekt rosenweg-4303, rosenweg_basis docs/push.md): oeffentliche
+// Client-Angaben in google-services.json. Fehlt die Datei (z. B. in einem Fork),
+// baut die App ohne FCM; Meldungen kommen dann ueber die eigene Verbindung.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
 }
 
 android {
