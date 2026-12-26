@@ -42,7 +42,7 @@ class Erinnerung {
     final raum = r.raumName ?? 'Waschküche';
     final zeit = '${_uhr(r.von)}–${_uhr(r.bis)}';
     if (r.laeuft(jetzt)) {
-      return Erinnerung(r, ErinnerungsArt.laeuft, 'Deine Reservation läuft: $raum bis ${_uhr(r.bis)}.');
+      return Erinnerung(r, ErinnerungsArt.laeuft, 'Ihre Reservation läuft: $raum bis ${_uhr(r.bis)}.');
     }
     final bis = r.von.difference(jetzt);
     if (bis > voraus) return null;

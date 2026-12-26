@@ -38,7 +38,7 @@ void main() {
   group('Erinnerung', () {
     test('laeuft, gleich, demnaechst, zu weit weg', () {
       expect(Erinnerung.fuer([_r(1, DateTime(2026, 11, 25, 10), DateTime(2026, 11, 25, 12))], _jetzt)!.text,
-          'Deine Reservation läuft: Waschküche 1 bis 12:00.');
+          'Ihre Reservation läuft: Waschküche 1 bis 12:00.');
       final bald = Erinnerung.fuer([_r(2, DateTime(2026, 11, 25, 10, 30), DateTime(2026, 11, 25, 12))], _jetzt)!;
       expect(bald.art, ErinnerungsArt.bald);
       expect(bald.text, 'In 10 Minuten: Waschküche 1, 10:30–12:00.');
@@ -100,7 +100,7 @@ void main() {
     // eigene heute 12:00–14:00 (in zwei Stunden), fremde heute 07:00–08:30
     expect(find.text('Heute 12:00–14:00: Waschküche 1.'), findsOneWidget);
     expect(find.text('12:00–14:00'), findsOneWidget);
-    expect(find.text('Du'), findsOneWidget);
+    expect(find.text('Sie'), findsOneWidget);
     expect(find.text('07:00–08:30'), findsOneWidget);
 
     await t.tap(find.text('Meine'));
@@ -304,7 +304,7 @@ void main() {
 
   testWidgets('Ohne Waschkueche: verstaendlicher Hinweis', (t) async {
     await zeigen(t, const Size(412, 860), attrappe: Attrappe(jetzt: _uhr, rechte: const {}, ohneRaeume: true));
-    expect(find.textContaining('Für dich ist keine Waschküche eingerichtet'), findsOneWidget);
+    expect(find.textContaining('Für Sie ist keine Waschküche eingerichtet'), findsOneWidget);
   });
 
   test('Kennung, Ordner und Logo passen zusammen', () {
