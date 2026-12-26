@@ -20,11 +20,11 @@ Telefon an – in der App gibt es dann kein „Abmelden“.
 Drei Bereiche – auf dem Handy unten, am Computer links:
 
 **Belegung** – die Woche der Waschküche als Raster (06–22 Uhr). Am Handy
-siehst du einen Tag, darüber die Tage zum Antippen; am Computer die ganze
-Woche. Gibt es mehrere Waschküchen, wählst du sie oben. Mit ‹ › blätterst du
+sehen Sie einen Tag, darüber die Tage zum Antippen; am Computer die ganze
+Woche. Gibt es mehrere Waschküchen, wählen Sie sie oben. Mit ‹ › blättern Sie
 wochenweise, „Heute“ springt zurück.
 
-- Deine Reservationen sind dunkel („Du“), die der anderen hell mit Name und
+- Ihre Reservationen sind dunkel („Sie“), die der anderen hell mit Name und
   Wohnung, Sperrzeiten grau mit Grund (z. B. Reinigung) – dort lässt sich
   nicht reservieren. Die rote Linie ist jetzt.
 - **Reservieren:** eine freie Stelle antippen (die Zeit ist dann schon
@@ -35,17 +35,17 @@ wochenweise, „Heute“ springt zurück.
   Serie höchstens ein Jahr. Wie viele Tage im Voraus und wie viele offene
   Reservationen je Person, stellt die Verwaltung ein (Standard 90 und 120).
   Eine Serie lässt gesperrte und belegte Wochen aus.
-- Einen Block antippen zeigt die Angaben; bei deinen kannst du stornieren
+- Einen Block antippen zeigt die Angaben; bei Ihren können Sie stornieren
   (bei einer Serie auch die ganze Serie).
 
-**Meine** – deine kommenden Reservationen nach Tag; rechts stornieren,
+**Meine** – Ihre kommenden Reservationen nach Tag; rechts stornieren,
 antippen für die Angaben (Serie stornieren).
 
 **Erinnerung** – ohne Push-Dienst. 15 Minuten vor jeder eigenen Reservation
 meldet sich das Gerät („Waschküche in 15 Minuten“); antippen zeigt die
 Reservation. Die App plant das selbst: beim Öffnen, nach jedem Reservieren
 oder Stornieren und auf Android/iOS etwa alle 15 Minuten im Hintergrund
-(z. B. wenn du im Web storniert hast). Beim ersten Reservieren fragt das
+(z. B. wenn Sie im Web storniert haben). Beim ersten Reservieren fragt das
 Gerät, ob die App Mitteilungen zeigen darf. Linux: nur solange die App offen
 ist. Auf den geteilten Telefonen gibt es keine Erinnerung (die Person
 wechselt). Zusätzlich steht der nächste Termin in den nächsten 36 Stunden

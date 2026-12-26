@@ -72,7 +72,7 @@ class _Blatt extends StatelessWidget {
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Text(eigene ? 'Deine Reservation' : 'Reserviert', style: t.titleLarge),
+            child: Text(eigene ? 'Ihre Reservation' : 'Reserviert', style: t.titleLarge),
           ),
           if (r.laeuft(jetzt))
             const Padding(padding: EdgeInsets.fromLTRB(16, 8, 16, 0), child: Hinweis('Läuft gerade.', art: HinweisArt.gut)),

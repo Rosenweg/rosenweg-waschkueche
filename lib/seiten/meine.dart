@@ -27,7 +27,7 @@ class MeineSeite extends StatelessWidget {
           if (offen.isEmpty) {
             kinder.add(const Padding(
               padding: EdgeInsets.all(16),
-              child: Hinweis('Du hast keine kommenden Reservationen. Unter „Belegung“ eine freie Zeit antippen '
+              child: Hinweis('Sie haben keine kommenden Reservationen. Unter „Belegung“ eine freie Zeit antippen '
                   'oder „Reservieren“ wählen.'),
             ));
           } else {

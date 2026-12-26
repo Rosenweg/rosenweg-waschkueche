@@ -783,7 +783,7 @@ class _ModulState extends State<_Modul> {
       children: [
         const Text('Waschküche je STWEG ein- oder ausschalten. Ausschuss: die eigene STWEG; Technik und Präsident: alle.'),
         const SizedBox(height: 8),
-        if (l.isEmpty) const Hinweis('Du darfst das Modul für keine STWEG schalten.'),
+        if (l.isEmpty) const Hinweis('Sie dürfen das Modul für keine STWEG schalten.'),
         for (final m in l) SwitchListTile(title: Text(m.name), value: m.aktiv, onChanged: (v) => _schalten(m, v)),
       ],
     );

@@ -117,9 +117,9 @@ class _BelegungSeiteState extends State<BelegungSeite> {
         padding: EdgeInsets.all(16),
         child: Align(
           alignment: Alignment.topCenter,
-          child: Hinweis('Für dich ist keine Waschküche eingerichtet. Reservieren können die Bewohnerinnen und Bewohner '
+          child: Hinweis('Für Sie ist keine Waschküche eingerichtet. Reservieren können die Bewohnerinnen und Bewohner '
               'einer Stockwerkeigentümergemeinschaft mit Waschküche (heute STWEG 3, Rosenweg 9). '
-              'Stimmt das nicht, melde dich bei der Technik.'),
+              'Stimmt das nicht, melden Sie sich bitte bei der Technik.'),
         ),
       );
     }
@@ -132,7 +132,7 @@ class _BelegungSeiteState extends State<BelegungSeite> {
         RasterEintrag<Object>(
           von: r.von,
           bis: r.bis,
-          titel: meine.contains(r.id) ? 'Du' : (r.person ?? 'Reserviert'),
+          titel: meine.contains(r.id) ? 'Sie' : (r.person ?? 'Reserviert'),
           untertitel: meine.contains(r.id) ? null : r.wohnung,
           art: meine.contains(r.id) ? RasterArt.eigen : RasterArt.fremd,
           daten: r,
